@@ -1,0 +1,112 @@
+# Make Data Count Kaggle Competition - Git Ignore File
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+.venv/
+
+# Jupyter Notebook
+.ipynb_checkpoints
+*.ipynb_checkpoints/
+
+# PyTorch
+*.pth
+*.pt
+checkpoints/
+lightning_logs/
+
+# TensorFlow/Keras
+*.h5
+*.hdf5
+
+# Hugging Face Transformers Cache (exclude from tracking)
+datasets/models/*/cache/
+**/cache/
+.cache/
+
+# Model outputs and experiments
+experiments/
+runs/
+logs/
+outputs/
+results/
+*.log
+
+# Data files (competition data should not be in repo)
+data/
+*.csv
+*.json
+*.txt
+*.xml
+*.pdf
+
+# IDE and Editor
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+
+# OS
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Competition specific
+submission.csv
+test_results/
+validation_output/
+
+# Temporary files
+tmp/
+temp/
+*.tmp
+*.temp
+
+# Large files that should be tracked with Git LFS
+*.bin
+*.safetensors
+*.model
+
+# Performance and profiling
+*.prof
+*.profile
+
+# Virtual environments
+.conda/
+conda-meta/
+
+# Pytest
+.pytest_cache/
+.coverage
+htmlcov/
+
+# MyPy
+.mypy_cache/
+.dmypy.json
+dmypy.json
+
+# Memory dumps
+*.dmp
+
+# Exception: Keep important config and metadata files
+!datasets/configs/*.json
+!datasets/**/metadata.json
+!datasets/**/model_metadata.json
+!datasets/README.md
+!CLAUDE.md
+!docs/*.md

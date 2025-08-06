@@ -1,0 +1,114 @@
+{
+  "dataset_name": "Make Data Count Offline Models (Enhanced)",
+  "models": [
+    {
+      "model_name": "prajjwal1/bert-tiny",
+      "successful_variant": "prajjwal1/bert-tiny",
+      "kaggle_path": "bert_tiny",
+      "description": "BERT Tiny - minimal resource requirements",
+      "priority": "fallback",
+      "files": [
+        "model.safetensors",
+        "tokenizer_config.json",
+        "special_tokens_map.json",
+        "config.json",
+        "tokenizer.json",
+        "vocab.txt"
+      ],
+      "config": {
+        "num_labels": 2,
+        "max_length": 256,
+        "label_mapping": {
+          "0": "Secondary",
+          "1": "Primary"
+        }
+      },
+      "validation_passed": true,
+      "offline_loading_tested": true
+    },
+    {
+      "model_name": "allenai/scibert_scivocab_uncased",
+      "successful_variant": "allenai/scibert_scivocab_uncased",
+      "kaggle_path": "scibert_scivocab_uncased",
+      "description": "SciBERT - optimal for scientific text classification",
+      "priority": "primary",
+      "files": [
+        "model.safetensors",
+        "tokenizer_config.json",
+        "special_tokens_map.json",
+        "config.json",
+        "tokenizer.json",
+        "vocab.txt"
+      ],
+      "config": {
+        "num_labels": 2,
+        "max_length": 256,
+        "label_mapping": {
+          "0": "Secondary",
+          "1": "Primary"
+        }
+      },
+      "validation_passed": true,
+      "offline_loading_tested": true
+    },
+    {
+      "model_name": "bert-base-uncased",
+      "successful_variant": "bert-base-uncased",
+      "kaggle_path": "bert_base_uncased",
+      "description": "BERT Base - robust general-purpose model",
+      "priority": "secondary",
+      "files": [
+        "model.safetensors",
+        "tokenizer_config.json",
+        "special_tokens_map.json",
+        "config.json",
+        "tokenizer.json",
+        "vocab.txt"
+      ],
+      "config": {
+        "num_labels": 2,
+        "max_length": 256,
+        "label_mapping": {
+          "0": "Secondary",
+          "1": "Primary"
+        }
+      },
+      "validation_passed": true,
+      "offline_loading_tested": true
+    },
+    {
+      "model_name": "distilbert-base-uncased",
+      "successful_variant": "distilbert-base-uncased",
+      "kaggle_path": "distilbert_base_uncased",
+      "description": "DistilBERT - efficient general-purpose model",
+      "priority": "secondary",
+      "files": [
+        "model.safetensors",
+        "tokenizer_config.json",
+        "special_tokens_map.json",
+        "config.json",
+        "tokenizer.json",
+        "vocab.txt"
+      ],
+      "config": {
+        "num_labels": 2,
+        "max_length": 256,
+        "label_mapping": {
+          "0": "Secondary",
+          "1": "Primary"
+        }
+      },
+      "validation_passed": true,
+      "offline_loading_tested": true
+    }
+  ],
+  "total_models": 4,
+  "competition": "Make Data Count - Finding Data References",
+  "features": [
+    "Complete offline compatibility",
+    "Multiple model format support",
+    "Pre-configured for competition",
+    "Helper loading scripts",
+    "Validation utilities"
+  ]
+}

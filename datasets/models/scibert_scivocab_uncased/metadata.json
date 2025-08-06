@@ -1,0 +1,25 @@
+{
+  "model_name": "allenai/scibert_scivocab_uncased",
+  "successful_variant": "allenai/scibert_scivocab_uncased",
+  "kaggle_path": "scibert_scivocab_uncased",
+  "description": "SciBERT - optimal for scientific text classification",
+  "priority": "primary",
+  "files": [
+    "model.safetensors",
+    "tokenizer_config.json",
+    "special_tokens_map.json",
+    "config.json",
+    "tokenizer.json",
+    "vocab.txt"
+  ],
+  "config": {
+    "num_labels": 2,
+    "max_length": 256,
+    "label_mapping": {
+      "0": "Secondary",
+      "1": "Primary"
+    }
+  },
+  "validation_passed": true,
+  "offline_loading_tested": true
+}

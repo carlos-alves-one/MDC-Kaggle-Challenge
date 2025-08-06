@@ -1,0 +1,25 @@
+{
+  "model_name": "bert-base-uncased",
+  "description": "BERT Base - robust general-purpose model",
+  "priority": "secondary",
+  "download_date": "/Users/carlosalves/dev/Kaggle-MDC-Challenge_v7/make-data-count-project",
+  "files_saved": [
+    "model.safetensors",
+    "model_metadata.json",
+    "cache",
+    "tokenizer_config.json",
+    "special_tokens_map.json",
+    "config.json",
+    "tokenizer.json",
+    "vocab.txt"
+  ],
+  "test_passed": true,
+  "model_config": {
+    "num_labels": 2,
+    "max_length": 256,
+    "label_mapping": {
+      "0": "Secondary",
+      "1": "Primary"
+    }
+  }
+}

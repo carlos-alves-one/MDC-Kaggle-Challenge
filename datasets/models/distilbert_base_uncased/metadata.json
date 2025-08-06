@@ -1,0 +1,25 @@
+{
+  "model_name": "distilbert-base-uncased",
+  "successful_variant": "distilbert-base-uncased",
+  "kaggle_path": "distilbert_base_uncased",
+  "description": "DistilBERT - efficient general-purpose model",
+  "priority": "secondary",
+  "files": [
+    "model.safetensors",
+    "tokenizer_config.json",
+    "special_tokens_map.json",
+    "config.json",
+    "tokenizer.json",
+    "vocab.txt"
+  ],
+  "config": {
+    "num_labels": 2,
+    "max_length": 256,
+    "label_mapping": {
+      "0": "Secondary",
+      "1": "Primary"
+    }
+  },
+  "validation_passed": true,
+  "offline_loading_tested": true
+}
